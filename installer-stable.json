@@ -1,9 +1,9 @@
 {
   "schema": "strela-release-index-v1",
   "channel": "installer-stable",
-  "sequence": 3,
-  "generated_at": "2026-11-30T12:11:33.766278Z",
-  "expires_at": "2027-02-28T12:11:33.766278Z",
+  "sequence": 4,
+  "generated_at": "2026-11-30T13:18:15.550215Z",
+  "expires_at": "2027-02-28T13:18:15.550215Z",
   "releases": [
     {
       "version": "0.1.0",
@@ -16,6 +16,10 @@
     {
       "version": "0.1.3",
       "manifest": "https://github.com/surkovjs/strela-releases/releases/download/installer-v0.1.3/installer-manifest.json"
+    },
+    {
+      "version": "0.1.4",
+      "manifest": "https://github.com/surkovjs/strela-releases/releases/download/installer-v0.1.4/installer-manifest.json"
     }
   ]
 }
